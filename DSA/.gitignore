@@ -5,5 +5,15 @@
 .idea/
 *.iml
 
-# Build output
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Java compiled files
+*.class
 out/
+bin/
